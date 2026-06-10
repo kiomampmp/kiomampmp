@@ -14,8 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
-kioma-mp
+Hello! 
 
 Focusing on: Math / Cybersecurity / ML / Quant Computing
 
