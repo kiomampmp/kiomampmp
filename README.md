@@ -14,3 +14,15 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+kioma-mp
+
+Focusing on: Math / Cybersecurity / ML / Quant Computing
+
+Other interests: Phylosophy, Essay Writing
+
+Currently Learning: DSA with Java, Calc III
+Contact Info: 
+- kioma-mp@proton.me
+
+Substack: @kiomamp
